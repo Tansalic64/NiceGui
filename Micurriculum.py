@@ -25,6 +25,8 @@ Características:
 from nicegui import ui
 from pathlib import Path
 from datetime import datetime
+import os
+
 
 # ==================== DATOS DEL CV ====================
 
@@ -517,4 +519,8 @@ if __name__ in {"__main__", "__mp_main__"}:
     print("\n" + "="*60 + "\n")
     
     # Ejecutar la aplicación
-    ui.run(title="CV - Pedro Antonio Cabaleiro", port=8050, host='0.0.0.0')
+    #ui.run(title="CV - Pedro Antonio Cabaleiro", port=8050, host='0.0.0.0')
+    
+    # Ejecutar la aplicación
+    port = int(os.environ.get("PORT", 8080))
+    ui.run(host="0.0.0.0", port=port, reload=False)
