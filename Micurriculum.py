@@ -27,7 +27,6 @@ from pathlib import Path
 from datetime import datetime
 import os
 
-
 # ==================== DATOS DEL CV ====================
 
 CV_DATA = {
@@ -132,8 +131,8 @@ CV_DATA = {
     "info_laboral": {
         "antigüedad": "32 años, 9 meses, 15 días",
         "dias_cotizados": "11.975 días",
-        "dni": "036086392J",
-        "ss": "360071524887",
+        "dni": "#########J",
+        "ss": "############",
         "situacion": "Disponible - En búsqueda activa"
     }
 }
